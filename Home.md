@@ -3,10 +3,12 @@ Astroschelle-SY135 is a dove tail adapter with integrated tube rings for the cin
 It was designed completely in FreeCAD 0.15 and above. At <http://dso-browser.com/picture/view/6173/equipment/by-dakloifarwa> you can see an impression of the first prototype.
 It was fabbed by <http://www.meltwerk.com>.  
 For a complete assembly you also need 4x knurled screws M4x20 and 4x M4 screw nuts.  
-Contributors welcome! You can find the CAD software package at <http://www.freecadweb.org/>. Thank you!  
+
 ***
 
 _Copyright notice:_  
   
 ![OSHWA logo](http://www.oshwa.org/wp-content/uploads/2014/03/oshw-logo-200-px.png)  
-This project is released as an open-source hardware project under the license CC-BY-4.0. For license details see the file LICENSE in the repository or the licence text at <https://creativecommons.org/licenses/by/4.0/>.
+This project is released as an open-source hardware project under the license CC-BY-4.0. For license details see the file LICENSE in the repository or the licence text at <https://creativecommons.org/licenses/by/4.0/>.  
+
+Contributors welcome! You can find the CAD software package at <http://www.freecadweb.org/>. Thank you!
