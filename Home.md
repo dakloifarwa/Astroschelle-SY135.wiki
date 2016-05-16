@@ -9,4 +9,4 @@ It was fabbed by <http://www.meltwerk.com>.
 _Copyright notice:_  
   
 ![OSHWA logo](http://www.oshwa.org/wp-content/uploads/2014/03/oshw-logo-200-px.png)  
-This project is released as an open-source hardware project. For license details see the file LICENSE in the repository.
+This project is released as an open-source hardware project under the license CC-BY-4.0. For license details see the file LICENSE in the repository or the licence text at <https://creativecommons.org/licenses/by/4.0/>.
