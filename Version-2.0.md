@@ -1,1 +1,2 @@
-Version 2.0
+Version 2.0 was completely rewritten in [OpenSCAD](http://www.openscad.org) to become more flexible due to OpenSCAD's parametric modellation concept.
+The main improvement is a much better lock mechanism. It consists of a statically linked connection (only produceable by 3D printers!) and on the other side a vertical screw connection with an embedded screw nut. The holder is now only one part. You need only two knurled M4 screws and two standard M4 screw nuts.
